@@ -32,7 +32,7 @@ If you plan to study engineering at a university in Kentucky, ask me about the [
 
 We participate in the US Air Force [CyberPatriot](https://www.uscyberpatriot.org/home) competiton. All students are invited to join a team.
 
-Our students also have access to Google's IT Support Certificate curriculum through through [Grow with Google](https://grow.google/certificates/). Google is offering this resource to select high schools and community colleges. In addition to expert training and hands-on projects designed to prepare you for a job in your field of choice, you'll get access to a resume building tool, mock interviews and career networking support designed to help you with your job search. You'll also be able to connect with over 130 US employers in the hiring consortium who are accepting candidates who have completed a Google Career Certificate.
+Our students also have access to the Google IT Support Certificate curriculum through through [Grow with Google](https://grow.google/certificates/). Google is offering this resource to select high schools and community colleges. In addition to expert training and hands-on projects designed to prepare you for a job in your field of choice, you'll get access to a resume building tool, mock interviews and career networking support designed to help you with your job search. You'll also be able to connect with over 130 US employers in the hiring consortium who are accepting candidates who have completed a Google Career Certificate.
 
 * Google IT Support
 * Google IT Automation with Python
