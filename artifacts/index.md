@@ -3,7 +3,7 @@ layout: page
 title: Artifacts
 tagline: Work created by our students
 ---
-**Jump To**: [Websites](#website-projects) / [Construct](#games-created-with-construct3) / [Unity](#games-created-with-unity) / [Python](#interactive-art-created-with-python-and-the-cmu-graphics-library) / [Projects](#project-based-programming)
+**Jump To**: [Websites](#website-projects) / [Construct](#games-created-with-construct3) / [Unity](#games-created-with-unity) / [Python](#interactive-art-created-with-python-and-the-cmu-graphics-library) / [Tech](#tech-design) / [Projects](#project-based-programming)
 
 ## HTML/CSS projects
 - [Nene Page](https://the1nene.codehs.me/)
@@ -185,6 +185,9 @@ tagline: Work created by our students
 - [Ghost](https://academy.cs.cmu.edu/sharing/purpleSpider4923)
 - [Robot Birthday](https://academy.cs.cmu.edu/sharing/tanCamel9132)
 - [Face](https://academy.cs.cmu.edu/sharing/saddleBrownMouse7178)
+
+## Tech Design
+-[Fall Semester Example 1](https://docs.google.com/presentation/d/1uxp7gQ4Q1JDTDKfUp0fxMCVfZLsy4vQw7rdFz60rcWU/edit?usp=sharing)
 
 ## Project Based Programming
 - [2026 First Robotics](https://docs.google.com/presentation/d/1sMmW_j3XwBvzPwuHZQLn0Xpma2FB_pOQeYkoYvJTjMI/edit?usp=sharing)
