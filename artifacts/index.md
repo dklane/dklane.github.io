@@ -187,8 +187,9 @@ tagline: Work created by our students
 - [Face](https://academy.cs.cmu.edu/sharing/saddleBrownMouse7178)
 
 ## Tech Design
-- [Fall Semester Example 1](https://docs.google.com/presentation/d/1uxp7gQ4Q1JDTDKfUp0fxMCVfZLsy4vQw7rdFz60rcWU/edit?usp=sharing)
-- [Fall Semester Example 2](https://docs.google.com/presentation/d/150ScQKx5XD86TZXpK2UJ2AHo1sDCpmZBNZisQaDrtpM/edit?usp=sharing)
+- [Fall Semester - student 1](https://docs.google.com/presentation/d/1uxp7gQ4Q1JDTDKfUp0fxMCVfZLsy4vQw7rdFz60rcWU/edit?usp=sharing)
+- [Fall Semester - student 2](https://docs.google.com/presentation/d/150ScQKx5XD86TZXpK2UJ2AHo1sDCpmZBNZisQaDrtpM/edit?usp=sharing)
+- [Fall Semester - student 3](https://docs.google.com/presentation/d/10GRV37nBm9hn_HU-XqbM4Ek4s39TZSp-TluEZmHLp3k/edit?usp=sharing)
 
 ## Project Based Programming
 - [2026 First Robotics](https://docs.google.com/presentation/d/1sMmW_j3XwBvzPwuHZQLn0Xpma2FB_pOQeYkoYvJTjMI/edit?usp=sharing)
