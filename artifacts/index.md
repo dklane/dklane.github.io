@@ -190,6 +190,7 @@ tagline: Work created by our students
 - [Fall Semester - Student 1](https://docs.google.com/presentation/d/1uxp7gQ4Q1JDTDKfUp0fxMCVfZLsy4vQw7rdFz60rcWU/edit?usp=sharing)
 - [Fall Semester - Student 2](https://docs.google.com/presentation/d/150ScQKx5XD86TZXpK2UJ2AHo1sDCpmZBNZisQaDrtpM/edit?usp=sharing)
 - [Fall Semester - Student 3](https://docs.google.com/presentation/d/10GRV37nBm9hn_HU-XqbM4Ek4s39TZSp-TluEZmHLp3k/edit?usp=sharing)
+- [Fall Semester - Student 4](https://docs.google.com/presentation/d/1dTqXvCI8SXLjPCoQiZy4eLghdQvoNq15sQd3kjvLCjw/edit?usp=sharing)
 
 ## Project Based Programming
 - [2026 First Robotics](https://docs.google.com/presentation/d/1sMmW_j3XwBvzPwuHZQLn0Xpma2FB_pOQeYkoYvJTjMI/edit?usp=sharing)
